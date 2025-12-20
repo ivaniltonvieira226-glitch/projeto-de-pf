@@ -3,9 +3,29 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Crud</title>
+    <link rel="stylesheet" href="style.css">
+    <title>Istim</title>
+    
 </head>
 <body>
-    <h1>Biblioteca de Jogos</h1>
-</body>
-</html>
+    <header>
+        <h1>Istim</h1>
+        <p>A melhor biblioteca de games </p>
+    </header>
+    <main>
+        <div id="buttons">
+            <button data-action="init">Iniciar biblioteca </button>
+            <button data-action="listagemMin">Listar jogos</button>
+            <button data-action="adicionarJogo">Adicionar jogos</button>
+            <button data-action="atualizarJogo">Atualizar Biblioteca</button>
+            <button data-action="removerJogo">Remover jogos</button>
+            <button data-action="clear">Limpar Biblioteca</button>
+            <button data-action="agruparPor">Agrupar jogos</button>
+            <button data-action="buscaJogos">Buscar jogos</button>
+            <button data-action="consultarJogos">Consultar jogos</button>
+            <button data-action="exit">Sair</button>
+        </div>
+        <div id="forms"></div>
+        <div id="output"></div>
+        <script type="module" src="ui.js"></script>
+    </main>
